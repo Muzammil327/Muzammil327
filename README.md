@@ -208,10 +208,10 @@ The shipping history of my own and client projects, listed separately from commu
 
 | Company | Role | Duration |
 |---|---|---|
-| **Axtra Studios** | Associate Software Engineer (Onsite) | Oct 2024 – Present |
-| **Devmate Solution** | Full Stack Developer (Remote) | Aug 2025 – Jan 2026 |
+| **Axtra Studios** | Associate Software Engineer (Onsite) | Dec 2024 – Present |
+| **Devmate Solution** | Full Stack Developer (Remote) | Sep 2025 – Nov 2026 |
 
-**Education:** Bachelor of Computer Science, Virtual University (2020 – 2024)
+**Education:** Bachelor of Computer Science, Virtual University (2023 – 2027)
 
 ---
 
